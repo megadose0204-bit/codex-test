@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>제1회 트리거스 ART 전시회</title>
+    <meta
+      name="description"
+      content="제1회 트리거스 ART 전시회. 대전 아르테미 갤러리에서 열리는 30인 이상 단체 디지털 아트 전시."
+    />
+    <script>
+      (function () {
+        var APP_VERSION = "2026-04-27-01";
+        var STORAGE_KEY = "triggers-art-version";
+        var RELOAD_KEY = "triggers-art-version-reloaded";
+        var currentUrl = new URL(window.location.href);
+        var storedVersion = localStorage.getItem(STORAGE_KEY);
+        var reloadMarker = sessionStorage.getItem(RELOAD_KEY);
+
+        if (storedVersion !== APP_VERSION) {
+          localStorage.setItem(STORAGE_KEY, APP_VERSION);
+
+          if (reloadMarker !== APP_VERSION) {
+            sessionStorage.setItem(RELOAD_KEY, APP_VERSION);
+            currentUrl.searchParams.set("v", APP_VERSION);
+            window.location.replace(currentUrl.toString());
+          }
+        } else if (currentUrl.searchParams.get("v") !== APP_VERSION) {
+          currentUrl.searchParams.set("v", APP_VERSION);
+          window.location.replace(currentUrl.toString());
+        } else if (reloadMarker && reloadMarker !== APP_VERSION) {
+          sessionStorage.removeItem(RELOAD_KEY);
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="./styles/style.css?v=2026-04-27-01" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header" data-header>
+        <div class="container header-inner">
+          <a class="brand" href="#hero" aria-label="트리거스 홈">TRIGGERS</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-navigation"
+            data-menu-toggle
+          >
+            <span></span>
+            <span></span>
+          </button>
+          <nav class="site-nav" id="site-navigation" data-navigation>
+            <a href="#about">Exhibition</a>
+            <a href="#artists">Artists</a>
+            <a href="#visit">Visit</a>
+            <a href="#apply">Apply</a>
+            <a href="#footer">Contact</a>
+          </nav>
+          <div class="header-actions">
+            <a class="button button-ghost" href="#" data-apply-link>작가 참가 신청</a>
+            <a class="button button-primary" href="#" data-visit-link>관람 신청</a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero section" id="hero">
+          <div class="hero-noise" aria-hidden="true"></div>
+          <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+          <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+          <div class="container hero-layout">
+            <div class="hero-copy reveal">
+              <p class="eyebrow">Digital Art Exhibition</p>
+              <h1>
+                <span>제1회</span>
+                <span>트리거스</span>
+                <span>ART 전시회</span>
+              </h1>
+              <p class="hero-lead">
+                서로 다른 감각이 한 공간 안에서 마주하는 동시대 디지털 아트 전시
+              </p>
+              <div class="hero-meta">
+                <p>2026.05.30 - 2026.06.05</p>
+                <p>대전 아르테미 갤러리</p>
+              </div>
+              <p class="hero-description">
+                30명 이상의 작가가 한 사람당 한 점의 작품으로 참여하는 단체전이다.
+                전체 작품 수는 최종 참여 인원에 따라 유동적으로 구성된다.
+              </p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#" data-apply-link>
+                  전시 작가로 참가 신청하기
+                </a>
+                <a class="button button-secondary" href="#" data-visit-link>
+                  전시 관람 신청하기
+                </a>
+              </div>
+            </div>
+            <div class="hero-panel reveal reveal-delay" data-tilt>
+              <div class="panel-artwork">
+                <p class="panel-kicker">Curated Frame</p>
+                <div class="panel-gradient"></div>
+                <div class="panel-grid"></div>
+                <div class="panel-ring panel-ring-1"></div>
+                <div class="panel-ring panel-ring-2"></div>
+                <div class="panel-light"></div>
+                <div class="panel-text">
+                  <p>Signal</p>
+                  <p>Trace</p>
+                  <p>Surface</p>
+                  <p>Echo</p>
+                </div>
+              </div>
+              <div class="panel-caption">
+                이미지는 더 이상 고정된 결과가 아니라, 감각과 연산이 만나는 하나의
+                장면이 된다.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-dark" id="about">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">About the Exhibition</p>
+              <h2>하나의 설명보다, 여러 결의 감각이 먼저 도착하는 전시</h2>
+            </div>
+            <div class="about-grid">
+              <div class="about-copy reveal">
+                <p>
+                  제1회 트리거스 ART 전시회는 디지털 환경 안에서 확장되는 시각적 감각과
+                  표현의 결을 함께 살펴보는 단체전이다. 이번 전시는 30명 이상의 작가가
+                  각자의 방식으로 구축한 한 점의 작업을 통해, 동시대 이미지가 머무는
+                  표면과 그 안의 감응을 하나의 공간 안에 펼쳐 보인다.
+                </p>
+                <p>
+                  기술을 전면에 내세우기보다, 오늘의 화면과 감각이 어떻게 새로운 시각
+                  언어로 이어지는지에 주목한다. 서로 다른 결의 작업들이 한 공간 안에서
+                  교차하며 하나의 전시 리듬을 만든다.
+                </p>
+              </div>
+              <aside class="about-note reveal reveal-delay">
+                <p class="note-title">Exhibition Overview</p>
+                <ul class="info-list">
+                  <li><span>형태</span><strong>30인 이상 단체전</strong></li>
+                  <li><span>출품</span><strong>작가 1인당 1작품</strong></li>
+                  <li><span>장소</span><strong>대전 아르테미 갤러리</strong></li>
+                  <li><span>기간</span><strong>5월 30일 - 6월 5일</strong></li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="highlights">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Exhibition Highlights</p>
+              <h2>전시를 구성하는 네 가지 기준</h2>
+            </div>
+            <div class="highlight-grid">
+              <article class="highlight-card reveal" data-tilt>
+                <p class="highlight-number">30+</p>
+                <h3>30인 이상 단체전</h3>
+                <p>
+                  다양한 시선과 조형 감각이 한 전시 안에서 공존하는 구성을 지향한다.
+                </p>
+              </article>
+              <article class="highlight-card reveal reveal-delay" data-tilt>
+                <p class="highlight-number">1</p>
+                <h3>1인 1작품 구성</h3>
+                <p>
+                  각 작가는 하나의 작업에 집중해 자신만의 밀도와 인상을 선명하게
+                  드러낸다.
+                </p>
+              </article>
+              <article class="highlight-card reveal" data-tilt>
+                <p class="highlight-number">Variable</p>
+                <h3>유동적인 전시 구성</h3>
+                <p>
+                  전체 작품 수는 최종 참여 인원에 따라 조정되며, 전시는 그 흐름에 맞춰
+                  유연하게 완성된다.
+                </p>
+              </article>
+              <article class="highlight-card reveal reveal-delay" data-tilt>
+                <p class="highlight-number">Daejeon</p>
+                <h3>대전 아르테미 갤러리</h3>
+                <p>
+                  작품과 관람의 호흡을 안정적으로 느낄 수 있는 공간 안에서 전시가
+                  펼쳐진다.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-accent" id="keywords">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Curatorial Keywords</p>
+              <h2>서로 다른 이미지의 결을 읽는 네 개의 시선</h2>
+              <p class="section-description">
+                이번 전시는 서로 다른 방식으로 생성되고 축적된 이미지의 결을 네 가지
+                키워드로 나누어 바라본다.
+              </p>
+            </div>
+            <div class="keyword-grid">
+              <article class="keyword-card reveal" data-tilt>
+                <h3>Signal</h3>
+                <p>감각이 처음 포착되는 순간의 미세한 신호와 긴장을 다룬다.</p>
+              </article>
+              <article class="keyword-card reveal reveal-delay" data-tilt>
+                <h3>Trace</h3>
+                <p>흔적처럼 남는 이미지의 층위와 시간의 잔상을 살펴본다.</p>
+              </article>
+              <article class="keyword-card reveal" data-tilt>
+                <h3>Surface</h3>
+                <p>화면의 표면과 질감, 그리고 그 안에서 형성되는 시각적 밀도에 주목한다.</p>
+              </article>
+              <article class="keyword-card reveal reveal-delay" data-tilt>
+                <h3>Echo</h3>
+                <p>하나의 이미지가 다른 감각으로 번져 나가는 여운과 반향을 담아낸다.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="artists">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Artists</p>
+              <h2>각자의 한 점이 모여 전시의 리듬이 된다</h2>
+              <p class="section-description">
+                참여 작가 각자는 한 점의 작업을 통해 자신만의 시선과 리듬을 제안한다.
+                개별 작품은 독립적으로 놓이면서도, 전시 전체 안에서는 하나의 흐름으로
+                연결된다.
+              </p>
+            </div>
+            <div class="artist-layout">
+              <div class="artist-preview reveal">
+              <div class="artist-placeholder" data-tilt>
+                <span>Artists Lineup</span>
+                <strong>30명 이상 참여 예정</strong>
+              </div>
+              </div>
+              <div class="artist-copy reveal reveal-delay">
+                <p>
+                  작가 리스트와 작품 정보는 최종 참여 확정 이후 순차적으로 공개할 수
+                  있다. 현재 랜딩페이지에서는 전시의 방향과 구성, 참여 방식이 먼저
+                  전달되도록 설계한다.
+                </p>
+                <ul class="artist-points">
+                  <li>작가별 1작품 중심 구성</li>
+                  <li>작품 정보는 추후 카드형 리스트로 확장 가능</li>
+                  <li>참여 인원에 따라 노출 영역 유연하게 조정 가능</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-dark" id="visit">
+          <div class="container visit-layout">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Visit Information</p>
+              <h2 class="visit-title">
+                <span>전시를 관람하는</span>
+                <span>방식도 하나의</span>
+                <span>흐름으로 설계한다.</span>
+              </h2>
+              <p class="section-description">
+                전시는 대전 아르테미 갤러리에서 5월 30일부터 6월 5일까지 진행된다.
+                관람 신청은 별도의 구글폼을 통해 접수되며, 상세 일정과 안내는 신청자
+                기준으로 순차 전달할 수 있다.
+              </p>
+            </div>
+            <div class="visit-stack">
+              <div class="venue-visual reveal reveal-delay" data-tilt>
+                <a
+                  class="venue-photo venue-photo-main venue-map-link"
+                  href="https://naver.me/xYvs7hCC"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="대전 아르테미 갤러리 카페 네이버 지도 보기"
+                >
+                  <img
+                    src="./images/아르테미갤러리카페.png"
+                    alt="대전 아르테미 갤러리 카페 위치 지도"
+                  />
+                  <div class="venue-photo-label">
+                    <span>Venue Map</span>
+                    <strong>Artemi Gallery Cafe</strong>
+                  </div>
+                </a>
+                <div class="venue-photo venue-photo-route">
+                  <p>중구청역 4번 출구 도보 약 400m</p>
+                  <p>중앙로역 7번 출구 도보 약 686m</p>
+                  <p>대전역에서 약 1.5km</p>
+                </div>
+              </div>
+              <div class="visit-card reveal reveal-delay" data-tilt>
+                <ul class="info-list">
+                  <li><span>전시명</span><strong>제1회 트리거스 ART 전시회</strong></li>
+                  <li><span>장소</span><strong>대전 아르테미 갤러리 카페</strong></li>
+                  <li><span>주소</span><strong>대전광역시 중구 보문로 310, 대제빌딩 1층</strong></li>
+                  <li><span>기간</span><strong>5월 30일 - 6월 5일</strong></li>
+                  <li><span>관람 신청</span><strong>구글폼 사전 접수</strong></li>
+                </ul>
+                <div class="visit-route">
+                  <p class="route-title">찾아가는 길</p>
+                  <ul class="route-list">
+                    <li>지하철 1호선 중구청역 4번 출구에서 도보 약 400m</li>
+                    <li>지하철 1호선 중앙로역 7번 출구에서 도보 약 686m</li>
+                    <li>대전역에서 약 1.5km, 택시 약 10분</li>
+                    <li>버스 108, 511, 603번 이용 후 대전보호관찰소 정류장 하차, 세무서 방향으로 약 100m 직진</li>
+                  </ul>
+                </div>
+                <div class="map-links">
+                  <a class="button button-ghost" href="#" data-naver-map-link>네이버 지도 보기</a>
+                  <a class="button button-ghost" href="#" data-google-map-link>구글 지도 보기</a>
+                </div>
+                <a class="button button-primary button-block" href="#" data-visit-link>
+                  관람 신청하기
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="apply">
+          <div class="container apply-layout">
+            <div class="apply-copy reveal">
+              <p class="eyebrow">Open Call</p>
+              <h2>전시에 참여하는 한 점의 작업이 또 다른 장면을 만든다</h2>
+              <p>
+                제1회 트리거스 ART 전시회는 30명 이상의 작가가 함께 만드는 단체전으로
+                운영된다. 참여 작가는 1인당 1작품을 제출하는 방식으로 전시에 함께할 수
+                있으며, 전체 작품 수는 최종 참여 인원에 따라 달라질 수 있다.
+              </p>
+              <p>전시 작가 참가 신청은 별도의 구글폼을 통해 접수된다.</p>
+            </div>
+            <div class="apply-panel reveal reveal-delay" data-tilt>
+              <div class="apply-panel-inner">
+                <p class="apply-label">Apply as an Exhibiting Artist</p>
+                <ul class="apply-list">
+                  <li>30명 이상 참여하는 단체전</li>
+                  <li>작가 1인당 1작품 제출 방식</li>
+                  <li>최종 작품 수는 참여 인원에 따라 변동 가능</li>
+                  <li>접수 방식은 구글폼 별도 운영</li>
+                </ul>
+                <a class="button button-primary button-block" href="#" data-apply-link>
+                  전시 작가로 참가 신청하기
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section final-cta" id="cta">
+          <div class="container final-cta-inner reveal" data-tilt>
+            <p class="eyebrow">Join the Flow</p>
+            <h2>하나의 장면으로 머무는 전시가 아니라, 서로 다른 감각이 겹쳐지는 시간을 함께 만든다</h2>
+            <p class="section-description">
+              전시에 참여하거나, 전시를 관람하며 그 흐름에 함께할 수 있다.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#" data-apply-link>작가 참가 신청</a>
+              <a class="button button-secondary" href="#" data-visit-link>관람 신청</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="footer">
+        <div class="container footer-layout">
+          <div class="footer-brand reveal">
+            <p class="footer-logo">TRIGGERS</p>
+            <p class="footer-text">주최. 주관 | 트리거스</p>
+            <p class="footer-text">장소 | 대전 아르테미 갤러리</p>
+            <p class="footer-text">기간 | 5월 30일 - 6월 5일</p>
+          </div>
+          <div class="footer-links reveal reveal-delay">
+            <a href="#" data-contact-link>Instagram</a>
+            <a href="mailto:contact@triggers.art">Contact</a>
+            <a href="#" data-apply-link>Apply</a>
+            <a href="#" data-visit-link>Visit</a>
+          </div>
+          <p class="footer-copy reveal">
+            Copyright 2026. 트리거스. All rights reserved.
+          </p>
+        </div>
+      </footer>
+    </div>
+    <script src="./scripts/main.js?v=2026-04-27-01"></script>
+  </body>
+</html>
