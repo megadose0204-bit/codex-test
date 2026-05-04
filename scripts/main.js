@@ -1,6 +1,6 @@
 const APP_CONFIG = {
   applyUrl: "https://forms.gle/XT9k76G4nESxZmsr9",
-  visitUrl: "",
+  visitUrl: "https://forms.gle/3zxgP2nKsyxcaVUQ8",
   instagramUrl: "",
   googleMapUrl: "https://naver.me/xYvs7hCC",
   naverMapUrl: "https://naver.me/xYvs7hCC",
